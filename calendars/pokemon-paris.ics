@@ -3199,4 +3199,39 @@ ACTION:DISPLAY
 DESCRIPTION:Le code JCC Pokémon Pocket Worlds 2026 expire demain.
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-concierge-2026-11@openai
+DTSTAMP:20261108T030800Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20261101T100000
+DTEND;TZID=Europe/Paris:20261101T102000
+SUMMARY:🌆 CROSSWORLDS — Pokémon × Cyberpunk | Les fantômes de la m
+ émoire
+DESCRIPTION:Novembre 2026\, automne parisien. Les fantômes de la mémoire 
+ : Osselait et Johnny Silverhand. Kanto génération I\, Lavanville \; Nigh
+ t City 2077. Deuil\, identité\, conscience numérisée. Verdict SAVE. Auc
+ un achat. Total TTC 0\,00 EUR / 50 EUR \; économies 50\,00 EUR. Rituel 75
+  min : Lavanville\, cartes de collection\, souvenirs de Johnny dans le jeu
+  possédé\, exposition de deux cartes. Mini-expédition 0 EUR \; no-buy 0
+  EUR. Score 91/100 \; visuel vert validée. Événements existants non dup
+ liqués : 6 novembre Règne Delta et vague premium 30 ans à confirmer \; 
+ 14 novembre Royaume du TCG \; 28 novembre Défi de Ligue UltraJeux Oberkam
+ pf et ateliers biodiversité Paris. Cyberpunk : mise à jour 2.5 Edgerunne
+ rs 2 le 22 octobre et défi photo du 30 octobre. Sources : https://www.pok
+ emon.com/fr/actualites/jcc-pokemon-apercu-des-produits-mega-evolution-regn
+ e-delta \; https://www.cyberpunk.net/fr/news/ . Aucun lien d'achat car auc
+ un produit retenu.
+CATEGORIES:POKEMON,CYBERPUNK,CONCIERGE,MONTHLY-EXPERIENCE
+X-POKEMON-CONCIERGE:YES
+X-CROSSWORLDS-CONCIERGE:YES
+X-CROSSWORLDS-BUDGET:50EUR
+X-CROSSWORLDS-MONTH:2026-11
+X-CROSSWORLDS-VERDICT:SAVE
+X-CROSSWORLDS-SCORE:91
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:CROSSWORLDS novembre - Les fantômes de la mémoire
+END:VALARM
+END:VEVENT
 END:VCALENDAR
