@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIA CHRISTI//Monthly Experience//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:VIA CHRISTI
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+DTSTART:19960331T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19961027T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:via-christi-2026-12@openai
+DTSTAMP:20261127T232500Z
+DTSTART;TZID=Europe/Paris:20261201T100000
+DTEND;TZID=Europe/Paris:20261201T103000
+SEQUENCE:0
+SUMMARY:✝️ VIA CHRISTI — Lux in Tenebris
+CATEGORIES:CHRISTIANITY,FAITH,SPIRITUALITY,MONTHLY-EXPERIENCE
+X-VIA-CHRISTI:YES
+X-VIA-CHRISTI-BUDGET:50EUR
+X-VIA-CHRISTI-MONTH:2026-12
+DESCRIPTION:Thème : la rencontre avec le Christ.\nPassage : Jean 1:5 (AELF
+ ) https://www.aelf.org/bible/Jn/1\nAcquisitions : aucune. Total TTC : 0 EU
+ R. Restant : 50 EUR.\nArt : L’Annonciation de Fra Angelico https://smart
+ history.org/fra-angelico-the-annunciation-and-life-of-the-virgin-c-1426/\n
+ Musique : O Come Emmanuel https://www.churchofengland.org/faith/advent-and
+ -christmas/o-come-emmanuel\nRituel : lecture de Jean et prière personnell
+ e quotidienne facultative.\nExpédition : Notre-Dame de Paris\, entrée gr
+ atuite https://www.notredamedeparis.fr/visiter/reserver-gratuitement/\nAlt
+ ernative gratuite : lecture et contemplation à domicile. Verdict : NO-BUY
+ .\nDates : Avent 29 novembre\, 6\, 13\, 20 décembre \; Immaculée Concept
+ ion 8 décembre (catholique) \; Noël 25 décembre \; Sainte Famille 27 d
+ écembre (catholique).
+END:VEVENT
+END:VCALENDAR
