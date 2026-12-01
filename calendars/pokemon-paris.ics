@@ -3236,26 +3236,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-concierge-2026-12@openai
-DTSTAMP:20261201T090218Z
-SEQUENCE:0
+DTSTAMP:20261201T092200Z
+LAST-MODIFIED:20261201T092200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261201T100000
 DTEND;TZID=Europe/Paris:20261201T102000
 SUMMARY:🌆 CROSSWORLDS — Pokémon × Cyberpunk | Loin du bruit du monde
-DESCRIPTION:Décembre 2026 — Loin du bruit du monde. Refuges\, artisanat 
- japonais et musique indépendante. Pokémon : making-of La Réceptionniste
-  Pokémon (https://about.netflix.com/en/news/making-of-pokemon-concierge).
-  Cyberpunk : Growl FM (https://www.cyberpunk.net/fr/news/47455/annonce-des
- -gagnants-du-concours-de-musique). Aucun achat retenu : total TTC 0 EUR\, 
- restant 50 EUR. Mini-expédition facultative : Panam Palmer La Famille Fai
- t la Force Retail 085\, 8 EUR affichés\, prix final et vendeur à vérifi
- er : https://cardnexus.com/fr/explore/cyberpunk/versions/panam-palmer-stre
- ngth-through-family. Rituel 50 min : making-of\, deux cartes\, Growl FM et
-  photo dans les Badlands. Alternative gratuite : expérience principale. V
- erdict SELECTIVE BUY\, 92/100. Concours photo Cyberpunk : gagnants au plus
-  tard le 18 décembre 2026 (https://www.cyberpunk.net/index.php/fr/news/52
- 154/defi-du-mode-photo-edition-mise-a-jour-edgerunners-2). Collection Wint
- er Night Sky annoncée le 14 octobre\, disponibilité France non confirmé
- e.
+DESCRIPTION:Décembre 2026 — Loin du bruit du monde. Making-of La Récept
+ ionniste Pokémon : https://about.netflix.com/en/news/making-of-pokemon-co
+ ncierge\nGrowl FM : https://www.cyberpunk.net/fr/news/47455/annonce-des-ga
+ gnants-du-concours-de-musique\nPanam Palmer Strength Through Family Retail
+  085 : rupture de stock selon CardNexus. https://cardnexus.com/fr/explore/
+ cyberpunk/versions/panam-palmer-strength-through-family\nRituel 50 min : m
+ aking-of\, deux cartes\, Growl FM et photographie des Badlands. Aucun acha
+ t retenu. Budget TTC 0 EUR\, restant 50 EUR. Verdict SAVE.
 CATEGORIES:POKEMON,CYBERPUNK,CONCIERGE,MONTHLY-EXPERIENCE
 X-CROSSWORLDS-CONCIERGE:YES
 X-CROSSWORLDS-BUDGET:50EUR
