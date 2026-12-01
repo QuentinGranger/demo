@@ -23,26 +23,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:via-christi-2026-12@openai
-DTSTAMP:20261127T232500Z
+DTSTAMP:20261201T092700Z
+LAST-MODIFIED:20261201T092700Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261201T100000
 DTEND;TZID=Europe/Paris:20261201T103000
-SEQUENCE:0
-SUMMARY:✝️ VIA CHRISTI — Lux in Tenebris
+SUMMARY:✝️ VIA CHRISTI — I : Sur les pas du Christ
+DESCRIPTION:Icône Christ Pantocrator NDC302 : 20 EUR https://www.artisanat
+ monastique.com/icones/7182-icone-christ-pantocrator--2000000640655.html\nL
+ e Messie tome 4 : 12\,90 EUR https://blfstore.com/collections/livres/produ
+ cts/manga-le-messie-vol-4\nTotal 32\,90 EUR\, restant 17\,10 EUR. Découve
+ rtes : Le Caravage\, Taizé\, Jean 1\,39 https://www.aelf.org/bible/Jn/1
 CATEGORIES:CHRISTIANITY,FAITH,SPIRITUALITY,MONTHLY-EXPERIENCE
 X-VIA-CHRISTI:YES
 X-VIA-CHRISTI-BUDGET:50EUR
 X-VIA-CHRISTI-MONTH:2026-12
-DESCRIPTION:Thème : la rencontre avec le Christ.\nPassage : Jean 1:5 (AELF
- ) https://www.aelf.org/bible/Jn/1\nAcquisitions : aucune. Total TTC : 0 EU
- R. Restant : 50 EUR.\nArt : L’Annonciation de Fra Angelico https://smart
- history.org/fra-angelico-the-annunciation-and-life-of-the-virgin-c-1426/\n
- Musique : O Come Emmanuel https://www.churchofengland.org/faith/advent-and
- -christmas/o-come-emmanuel\nRituel : lecture de Jean et prière personnell
- e quotidienne facultative.\nExpédition : Notre-Dame de Paris\, entrée gr
- atuite https://www.notredamedeparis.fr/visiter/reserver-gratuitement/\nAlt
- ernative gratuite : lecture et contemplation à domicile. Verdict : NO-BUY
- .\nDates : Avent 29 novembre\, 6\, 13\, 20 décembre \; Immaculée Concept
- ion 8 décembre (catholique) \; Noël 25 décembre \; Sainte Famille 27 d
- écembre (catholique).
 END:VEVENT
 END:VCALENDAR
