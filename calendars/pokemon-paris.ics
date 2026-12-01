@@ -3236,20 +3236,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-concierge-2026-12@openai
-DTSTAMP:20261201T092200Z
-LAST-MODIFIED:20261201T092200Z
-SEQUENCE:1
+DTSTAMP:20261201T092700Z
+LAST-MODIFIED:20261201T092700Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Paris:20261201T100000
-DTEND;TZID=Europe/Paris:20261201T102000
-SUMMARY:🌆 CROSSWORLDS — Pokémon × Cyberpunk | Loin du bruit du monde
-DESCRIPTION:Décembre 2026 — Loin du bruit du monde. Making-of La Récept
- ionniste Pokémon : https://about.netflix.com/en/news/making-of-pokemon-co
- ncierge\nGrowl FM : https://www.cyberpunk.net/fr/news/47455/annonce-des-ga
- gnants-du-concours-de-musique\nPanam Palmer Strength Through Family Retail
-  085 : rupture de stock selon CardNexus. https://cardnexus.com/fr/explore/
- cyberpunk/versions/panam-palmer-strength-through-family\nRituel 50 min : m
- aking-of\, deux cartes\, Growl FM et photographie des Badlands. Aucun acha
- t retenu. Budget TTC 0 EUR\, restant 50 EUR. Verdict SAVE.
+DTEND;TZID=Europe/Paris:20261201T103000
+SUMMARY:🌆 CROSSWORLDS — Pokémon × Cyberpunk | L'encre et le chrome
+DESCRIPTION:Cyberpunk 2077 Intégrale Deluxe tome 1 : 32 EUR\, E.Leclerc. h
+ ttps://www.e.leclerc/fp/cyberpunk-2077-tome-1-bd-9791039141550\nBudget 32 
+ EUR\, restant 18 EUR. Verdict BUY. Découverte artistique Yuka Morii et mi
+ ssion photographie Night City.
 CATEGORIES:POKEMON,CYBERPUNK,CONCIERGE,MONTHLY-EXPERIENCE
 X-CROSSWORLDS-CONCIERGE:YES
 X-CROSSWORLDS-BUDGET:50EUR
