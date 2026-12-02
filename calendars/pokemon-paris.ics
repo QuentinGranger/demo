@@ -3236,16 +3236,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-concierge-2026-12@openai
-DTSTAMP:20261201T092700Z
-LAST-MODIFIED:20261201T092700Z
-SEQUENCE:2
+DTSTAMP:20261202T001400Z
+LAST-MODIFIED:20261202T001400Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Paris:20261201T100000
 DTEND;TZID=Europe/Paris:20261201T103000
-SUMMARY:🌆 CROSSWORLDS — Pokémon × Cyberpunk | L'encre et le chrome
-DESCRIPTION:Cyberpunk 2077 Intégrale Deluxe tome 1 : 32 EUR\, E.Leclerc. h
- ttps://www.e.leclerc/fp/cyberpunk-2077-tome-1-bd-9791039141550\nBudget 32 
- EUR\, restant 18 EUR. Verdict BUY. Découverte artistique Yuka Morii et mi
- ssion photographie Night City.
+SUMMARY:🌆 CROSSWORLDS — Pokémon × Cyberpunk | Les archives du monde 
+ perdu
+DESCRIPTION:Recueil d'illustrations Pokémon - La Grande Aventure : 29\,90 
+ EUR\, Momie\, https://www.momie.fr/product/show/9782368524190/recueil-dill
+ ustrations-pokemon-la-grande-aventure\nCyberpunk 2077 XOXO : 18 EUR\, Exca
+ libur Comics\, https://www.excalibur-comics.fr/100-fusion/13715-cyberpunk-
+ 2077-xoxo-9791039131865.html\nTotal 47\,90 EUR\, restant 2\,10 EUR. Verdic
+ t BUY. Découverte Satoshi Yamamoto et exploration photographique de Pacif
+ ica.
 CATEGORIES:POKEMON,CYBERPUNK,CONCIERGE,MONTHLY-EXPERIENCE
 X-CROSSWORLDS-CONCIERGE:YES
 X-CROSSWORLDS-BUDGET:50EUR
