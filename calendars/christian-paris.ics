@@ -23,17 +23,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:via-christi-2026-12@openai
-DTSTAMP:20261201T092700Z
-LAST-MODIFIED:20261201T092700Z
-SEQUENCE:1
+DTSTAMP:20261202T001400Z
+LAST-MODIFIED:20261202T001400Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Paris:20261201T100000
 DTEND;TZID=Europe/Paris:20261201T103000
-SUMMARY:✝️ VIA CHRISTI — I : Sur les pas du Christ
-DESCRIPTION:Icône Christ Pantocrator NDC302 : 20 EUR https://www.artisanat
- monastique.com/icones/7182-icone-christ-pantocrator--2000000640655.html\nL
- e Messie tome 4 : 12\,90 EUR https://blfstore.com/collections/livres/produ
- cts/manga-le-messie-vol-4\nTotal 32\,90 EUR\, restant 17\,10 EUR. Découve
- rtes : Le Caravage\, Taizé\, Jean 1\,39 https://www.aelf.org/bible/Jn/1
+SUMMARY:✝️ VIA CHRISTI — I : Une lumière dans la nuit
+DESCRIPTION:Missel du dimanche 2027 : 9\,90 EUR\, Cultura\, https://www.cul
+ tura.com/p-missel-du-dimanche-edition-2027-9782227503724.html\nL'enfance d
+ u Christ dans l'art : 25 EUR\, https://www.soschretiensdorient.fr/fr/bouti
+ que/lenfance-du-christ-dans-lart/\nTotal 34\,90 EUR\, restant 15\,10 EUR. 
+ Découvertes : Georges de La Tour\, Avent\, Veni Emmanuel\, Jean 1\,5 http
+ s://www.aelf.org/bible/Jn/1
 CATEGORIES:CHRISTIANITY,FAITH,SPIRITUALITY,MONTHLY-EXPERIENCE
 X-VIA-CHRISTI:YES
 X-VIA-CHRISTI-BUDGET:50EUR
