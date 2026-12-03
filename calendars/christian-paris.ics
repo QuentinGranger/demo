@@ -23,18 +23,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:via-christi-2026-12@openai
-DTSTAMP:20261202T001400Z
-LAST-MODIFIED:20261202T001400Z
-SEQUENCE:2
+DTSTAMP:20261203T194800Z
+LAST-MODIFIED:20261203T194800Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Paris:20261201T100000
 DTEND;TZID=Europe/Paris:20261201T103000
-SUMMARY:✝️ VIA CHRISTI — I : Une lumière dans la nuit
-DESCRIPTION:Missel du dimanche 2027 : 9\,90 EUR\, Cultura\, https://www.cul
- tura.com/p-missel-du-dimanche-edition-2027-9782227503724.html\nL'enfance d
- u Christ dans l'art : 25 EUR\, https://www.soschretiensdorient.fr/fr/bouti
- que/lenfance-du-christ-dans-lart/\nTotal 34\,90 EUR\, restant 15\,10 EUR. 
- Découvertes : Georges de La Tour\, Avent\, Veni Emmanuel\, Jean 1\,5 http
- s://www.aelf.org/bible/Jn/1
+SUMMARY:✝️ VIA CHRISTI — I : Le visage de l'Invisible
+DESCRIPTION:Chapitre I — Le visage de l'Invisible. Icône Christ Pantocra
+ tor NDC302\, Artisanat Monastique : 20 EUR TTC\, derniers articles en stoc
+ k\, https://www.artisanatmonastique.com/icones/7182-icone-christ-pantocrat
+ or--2000000640655.html\nJésus et son monde\, Ludovic Nobel\, Éditions du
+  Cerf : 18 EUR\, en stock\, https://www.editionsducerf.fr/librairie/jesus-
+ et-son-monde/\nTotal 38 EUR\, restant 12 EUR\, hors livraison. Découverte
+ s : art du Pantocrator\, Nicée II\, Bethléem et grotte de la Nativité\,
+  https://whc.unesco.org/fr/list/1433/ \; Avent\, Matthieu 11.28 https://ww
+ w.aelf.org/bible/Mt/11 \; chant Rorate caeli. Invitations : lecture\, cont
+ emplation\, célébrations de l'Avent. Aucun achat effectué.
 CATEGORIES:CHRISTIANITY,FAITH,SPIRITUALITY,MONTHLY-EXPERIENCE
 X-VIA-CHRISTI:YES
 X-VIA-CHRISTI-BUDGET:50EUR
